@@ -1,0 +1,10 @@
+fwupd-refresh:x:117:
+admin:x:118:
+netdev:x:119:ubuntu
+lxd:x:120:ubuntu
+vagrant:x:1000:
+ubuntu:x:1001:
+Alumnos:x:1002:pepe
+pepe:x:1003:
+desarrollo:x:1004:
+soporte:x:1005:
